@@ -1,0 +1,1 @@
+console.log("Hello World! (from create-block-jeu_des_blocks block)");
